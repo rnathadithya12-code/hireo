@@ -1,0 +1,9 @@
+# Local runtime data (contains candidate profiles, resumes, credentials, and proctoring captures)
+/backend/profiles.json
+/frontend/data/db.json
+
+# Local tooling and generated files
+/.temp/
+__pycache__/
+*.py[cod]
+.venv/
